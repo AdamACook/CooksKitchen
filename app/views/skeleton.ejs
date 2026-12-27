@@ -1,3 +1,4 @@
+<%# skeleton.ejs %>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -12,13 +13,9 @@
 
 <body>
     <header>
-        <h1>Cook's Kitchen!</h1>
-        <nav>
-            <ul>
-                <li><a href="./skeleton">Skeleton</a></li>
-                <li><a href="./documentation">Documentation</a></li>
-            </ul>
-        </nav>
+        <div class="container-fluid">
+            <%- include('./partials/navbar.ejs') %>
+        </div>
     </header>
 
     <main>
@@ -33,7 +30,6 @@
         <p>&copy; 2026 Cook's Kitchen</p>
     </footer>
 
-    <script type="module" src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="./js/client.js"></script>
 </body>
 
