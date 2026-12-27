@@ -1,36 +1,24 @@
 <%# skeleton.ejs %>
-<!DOCTYPE html>
-<html lang="en">
+    <!DOCTYPE html>
+    <html lang="en">
+    <%- include('./partials/head.ejs') %>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="css/style.css">
-    <link rel="stylesheet" href="/css/bootstrap.min.css">
-    <script src="/js/bootstrap.bundle.min.js"></script>
-    <title>Cook's Kitchen!</title>
-</head>
+        <body>
+            <%- include('./partials/header.ejs') %>
 
-<body>
-    <header>
-        <div class="container-fluid">
-            <%- include('./partials/navbar.ejs') %>
-        </div>
-    </header>
+                <main>
+                    <p>Welcome to Cook's Kitchen!</p>
+                    <div class="container py-4 px-3 mx-auto">
+                        <h1>Hello, Bootstrap and npm!</h1>
+                        <button class="btn-solid theme-primary">Primary button</button>
+                    </div>
+                </main>
 
-    <main>
-        <p>Welcome to Cook's Kitchen!</p>
-        <div class="container py-4 px-3 mx-auto">
-            <h1>Hello, Bootstrap and npm!</h1>
-            <button class="btn-solid theme-primary">Primary button</button>
-        </div>
-    </main>
+                <footer>
+                    <p>&copy; 2026 Cook's Kitchen</p>
+                </footer>
 
-    <footer>
-        <p>&copy; 2026 Cook's Kitchen</p>
-    </footer>
+                <script src="./js/client.js"></script>
+        </body>
 
-    <script src="./js/client.js"></script>
-</body>
-
-</html>
+    </html>
