@@ -1,32 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="css/style.css">
-    <link rel="stylesheet" href="/css/bootstrap.min.css">
-    <script src="/js/bootstrap.bundle.min.js"></script>
-    <title>Cook's Kitchen!</title>
-</head>
-<body>
-    <header>
-        <h1>Cook's Kitchen!</h1>
-        <nav>
-            <ul>
-                <li><a href="./skeleton">Skeleton</a></li>
-                <li><a href="./documentation">Documentation</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <main>
-        <p>Welcome to Cook's Kitchen!</p>
-    </main>
+<%- include('./partials/head.ejs') %>
 
-    <footer>
-        <p>&copy; 2026 Cook's Kitchen</p>
-    </footer>
+    <body>
+        <%- include('./partials/header.ejs') %>
 
-    <script src="./js/client.js"></script>
-</body>
+            <main>
+                <p>Welcome to Cook's Kitchen!</p>
+            </main>
+
+            <footer>
+                <p>&copy; 2026 Cook's Kitchen</p>
+            </footer>
+
+            <script src="./js/client.js"></script>
+    </body>
+
 </html>

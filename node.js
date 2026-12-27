@@ -17,18 +17,12 @@ app.use("/js", express.static("node_modules/bootstrap/dist/js"));
 app.use(express.json());
 
 app.get("/", function (req, res) {
-    res.render('index', { title: 'EJS Example', message: 'Hello World' });
+    res.render('index');
 });
 
 app.get("/documentation", function (req, res) {
-    let doc = fs.readFileSync("./app/views/documentation.ejs", "utf8");
-    res.send(doc);
+    res.render('documentation');
 });
-
-/* app.get("/skeleton", function (req, res) {
-    let doc = fs.readFileSync("./app/views/skeleton.ejs", "utf8");
-    res.send(doc);
-}); */
 
 app.get('/skeleton', (req, res) => {
     res.render('skeleton');
